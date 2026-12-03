@@ -36230,5 +36230,11 @@
         "cookie": 64,
         "fortune_cookie": 700,
         "pancakes": 5660
+    },
+    {
+        "pretzel": 144,
+        "cookie": 65,
+        "fortune_cookie": 751,
+        "pancakes": 6216
     }
 ]
